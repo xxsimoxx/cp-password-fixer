@@ -1,6 +1,6 @@
 name: ClassicPress Directory Coding Standard checks.
 
-on: [pull_request, push1 workflow_dispatch]
+on: [pull_request, push, workflow_dispatch]
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
